@@ -39,6 +39,8 @@ Hard rules that came from real failures: `animIn` must pin `opacity=0` and initi
 | `references/board-to-ae-motion.md` | 路线 C：已验收展板 → 逐元素镜头动画（坐标体系、摄影机、`animIn`、防压字幕公式、QA、耗时） |
 | `references/audio.md` | 配乐风格模板、cue 编排、混音增益与响度目标、版本策略 |
 | `references/delivery.md` | 交付目录结构、说明文档与验收清单 |
+| `references/ring-layout-and-audio-swap.md` | 环图/花轮排布与配乐换风格：等角均布、匾额题签+五瓣花轮、AEP 配乐/音效分轨、流拷贝换混音 |
+| `references/course-submission-a3-qr.md` | 课程作业提交链路：A3 综合展板（PS 原生文字层 + 独立图片层）、学习通提交包、二维码/卡片生成与扫码平台限制 |
 
 ## 脚本
 
@@ -52,6 +54,9 @@ Hard rules that came from real failures: `animIn` must pin `opacity=0` and initi
 | `scripts/verify_delivery.py` | 校验成片规格、编码与响度 | ffmpeg、ffprobe |
 | `scripts/tif2jpg.py` | AE 抽帧 TIFF 目录 → JPG 预览 | Pillow |
 | `scripts/mp4_keyframes.py` | 成片按时间点抽关键帧 `KF##_t.jpg` | ffmpeg |
+| `scripts/aep_check_layers.jsx` | 只读：列出 AEP 主合成全部图层（hasAudio / audioActive / 入出点）写日志 | AE 2023 |
+| `scripts/make_qr_card.py` | 生成纯二维码 + 宣纸金框卡片并解码自检 | qrcode、Pillow、opencv-python |
+| `scripts/make_submission_a3_ps_template.py` | A3 综合展板（展板 + 截图 + 学生信息 + 二维码）PS 原生合成模板 | Photoshop 24.2、pywin32、Pillow |
 
 ## 环境
 

@@ -1,4 +1,4 @@
-﻿/* 将混好的音频导入 After Effects 主合成，另存为新的 AEP（绝不覆盖原工程）。
+/* 将混好的音频导入 After Effects 主合成，另存为新的 AEP（绝不覆盖原工程）。
  *
  * 用法（Windows）：
  *   1. 复制本文件为 my_add_audio.jsx，修改下面 CFG 的路径；

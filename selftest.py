@@ -13,7 +13,8 @@ import py_compile
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-REFS = ["psd-to-ai.md", "ae-build.md", "board-to-ae-motion.md", "audio.md", "delivery.md"]
+REFS = ["psd-to-ai.md", "ae-build.md", "board-to-ae-motion.md", "audio.md", "delivery.md",
+        "ring-layout-and-audio-swap.md", "course-submission-a3-qr.md"]
 FORBIDDEN = ["时间轮回", "许志源", "湖南软件", "C:/Users/", "C:\\Users\\", "E:/ai", "F:/.dsh", ".workbuddy"]
 
 for _s in (sys.stdout, sys.stderr):

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.0 — 2026-12-29
+
+- 新增「课程作业提交」链路：`references/course-submission-a3-qr.md` + `scripts/make_qr_card.py` / `scripts/make_submission_a3_ps_template.py` / `scripts/aep_check_layers.jsx`（A3 综合展板：PS 原生文字层 + 独立图片层；二维码卡片；学习通提交包；扫码平台限制）。
+- 新增「环图排布与配乐换风格」：`references/ring-layout-and-audio-swap.md`（等角均布、匾额题签 + 五瓣花轮、AEP 配乐/音效分轨、流拷贝换混音）。
+- `references/board-to-ae-motion.md` 更新：V2 分镜式改版、V3 大元素版、顶栏与字幕修正；`references/delivery.md` 与 `SKILL.md` 同步。
+
 ## v1.0.0 — 2026-12-24
 
 首次公开。
